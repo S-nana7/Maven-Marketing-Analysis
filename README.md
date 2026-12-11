@@ -58,7 +58,8 @@ The objective was to identify high-value customer segments, uncover opportunitie
 
 <p>
   <b>Excel Project:</b>
-  <a href="https://docs.google.com/spreadsheets/d/1HFYnAdcp0FIXROY47s6HQ6OuX7iRd0x1/edit?usp=sharing" target="_blank">
+  <a href="https://docs.google.com/spreadsheets/d/1WLQGbtKwxwmQGbQ-HZVqO1njqFIzFhzK/edit?usp=sharing" target="_blank">
     View Full Analysis
   </a>
 </p>
+
